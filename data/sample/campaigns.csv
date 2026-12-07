@@ -1,0 +1,7 @@
+campaign_id,campaign_type,start_time,end_time,campaign_description,participating_accounts
+CMP_001,Artificial Engagement Ring,2025-10-14 20:01:06.895567344,2025-12-14 00:54:23.975157312,Fictional campaign: a ring of human-operated accounts trade likes/comments on promoted posts.,SS_00026|SS_00471|SS_00614|SS_00663|SS_00774|SS_00942|SS_00946|SS_00994
+CMP_002,Artificial Engagement Ring,2025-10-14 18:57:35.576622282,2025-12-19 10:01:43.296185202,Fictional campaign: a ring of human-operated accounts trade likes/comments on promoted posts.,SS_00172|SS_00240|SS_00253|SS_00409|SS_00515|SS_00593|SS_00606|SS_00759
+CMP_003,Automated Amplification,2025-10-06 14:01:37.772206614,2025-12-30 02:50:31.633525224,Fictional campaign: scripted accounts amplify promoted posts within seconds of publication.,SS_00003|SS_00008|SS_00062|SS_00083|SS_00468|SS_00555|SS_00621|SS_00754|SS_00788|SS_00840
+CMP_004,Fake Follower Farm,2025-10-05 00:59:09.108183396,2025-12-15 10:28:24.232309578,Fictional campaign: freshly registered accounts inflate follower and like counts.,SS_00148|SS_00261|SS_00286|SS_00857|SS_00934|SS_00995
+CMP_005,Fake Follower Farm,2025-11-08 06:58:02.200421358,2025-12-11 10:58:18.903908682,Fictional campaign: freshly registered accounts inflate follower and like counts.,SS_00128|SS_00594|SS_00636|SS_00811|SS_00973|SS_00979
+CMP_006,Spam Wave,2025-10-11 09:28:07.310424990,2025-12-25 18:50:43.999225698,Fictional campaign: spam accounts flood promoted posts with mentions and links.,SS_00046|SS_00101|SS_00129|SS_00311|SS_00558|SS_00849|SS_00922|SS_00977

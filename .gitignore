@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+# Generated artefacts (re-create with: python scripts/run_pipeline.py --size dev)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.json
+models/saved/*.joblib
+models/saved/*.json
+# keep folder placeholders
+!.gitkeep
+!data/sample/*.csv
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# macOS
+.DS_Store
